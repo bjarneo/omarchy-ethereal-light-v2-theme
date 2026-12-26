@@ -2,9 +2,7 @@
 
 This theme pairs midnight blue text and indigo accents with a warm, pale background. Each of the four Pristine wallpapers includes a silent intro.
 
-[![Opaline, Rainveil, Windglass, Zephyr](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Opaline, Rainveil, Windglass, Zephyr](screenshots/gallery.webp)
 
 ## Install
 
